@@ -1,0 +1,74 @@
+[
+  {
+    "category": "Basic Information Query",
+    "question": "Bagaimana cara menyiram sayuran di pot agar tidak terlalu basah?",
+    "expected": "Menjelaskan cara memeriksa kelembapan media dan penyiraman berdasarkan kebutuhan",
+    "status": "success",
+    "error": null,
+    "reply": "Halo! Pertanyaan yang bagus sekali untuk pemula. Menyiram tanaman di pot memang gampang-gampang susah, karena kalau terlalu basah, akar bisa busuk. \n\nBerikut adalah panduan praktis untuk menyiram sayuran di pot agar kelembapannya pas:\n\n1. **Gunakan \"Tes Jari\"**\n   Sebelum menyiram, celupkan jari telunjuk Anda ke dalam media tanam (sedalam ruas pertama atau kedua). \n   * Jika rasanya masih lembap atau ada tanah/media yang menempel di jari, **jangan disiram dulu**.\n   * Jika rasanya sudah kering, saatnya tanaman disiram. Jadi, menyiram itu tidak harus selalu pakai jadwal tetap setiap hari, ya!\n\n2. **Perhatikan Lubang Drainase**\n   Pastikan pot Anda memiliki lubang di bagian bawahnya. Ini sangat penting supaya air berlebih bisa mengalir keluar dan tidak menggenangi akar. \n\n3. **Cara Menyiram yang Benar**\n   Siram bagian media tanamnya (pangkal tanaman), bukan daunnya. Terutama saat cuaca sedang lembap atau mendung, membasahi daun bisa memicu penyakit jamur pada tanaman.\n\nOh ya, supaya saya bisa kasih tips yang lebih pas, **media tanam apa yang Anda pakai di pot sekarang** (tanah biasa atau campuran sekam/kompos)? Dan di mana letak pot Anda (kena matahari langsung atau di tempat teduh)?",
+    "sources": [
+      "hidroponik-pemula: Hidroponik untuk Pemula",
+      "menanam-sayuran-rumahan: Panduan Menanam Sayuran Rumahan"
+    ],
+    "tool_used": null
+  },
+  {
+    "category": "Contextual Question",
+    "question": "Saya memiliki balkon 2 m2, terkena matahari 4 jam, dan ingin menanam sayuran. Apa yang cocok?",
+    "expected": "Meminta/menyadari kondisi cahaya dan lahan, lalu memberikan pilihan yang masuk akal",
+    "status": "success",
+    "error": null,
+    "reply": "Halo! Senang sekali bisa membantu Anda mulai berkebun di rumah. Balkon seluas 2 meter persegi adalah ruang yang sangat pas untuk mulai menanam sayuran sendiri.\n\nBerdasarkan kondisi Anda (**balkon 2 $m^2$** dan **mendapat sinar matahari sekitar 4 jam sehari**), jenis tanaman yang paling cocok adalah **sayuran daun**. Sayuran jenis ini tidak terlalu rewel dan bisa tumbuh dengan baik meskipun sinar mataharinya belum mencapai 6 jam penuh.\n\nBeberapa pilihan sayuran yang sangat cocok untuk Anda tanam:\n1. **Bayam**\n2. **Kangkung**\n3. **Caisim (sawi hijau)**\n4. **Selada**\n\nTanaman buah seperti cabai atau tomat kurang disarankan untuk saat ini, karena biasanya butuh sinar matahari lebih dari 6 jam sehari agar bisa berbuah lebat.\n\n---\n\n### Langkah Selanjutnya: Pilih Metode Tanam\nAgar saya bisa memberikan panduan langkah demi langkah yang paling pas, **kira-kira Anda lebih tertarik mencoba metode yang mana?**\n\n1. **Media Tanah di dalam Pot/Polybag** (Praktis, tinggal pakai media tanam jadi yang dibeli di toko tanaman).\n2. **Hidroponik Sederhana** (Misalnya sistem sumbu/*wick system*, bersih dan tidak pakai tanah, cocok untuk lahan sempit).\n\nSelain itu, apakah Anda memiliki **anggaran khusus** atau ingin memanfaatkan barang-barang bekas di rumah untuk wadah tanamnya? \n\nKabari saya ya, nanti kita mulai panduan praktisnya!",
+    "sources": [
+      "hidroponik-pemula: Hidroponik untuk Pemula",
+      "menanam-sayuran-rumahan: Panduan Menanam Sayuran Rumahan"
+    ],
+    "tool_used": null
+  },
+  {
+    "category": "Multi-turn Conversation",
+    "question": "Rencanakan kebun kecil untuk bayam. Saya punya lahan 2 m2.",
+    "expected": "Menggunakan informasi lahan dan memberikan langkah bertahap",
+    "status": "success",
+    "error": null,
+    "reply": "Halo! Senang sekali Anda mau mulai menanam sendiri di rumah. Bayam adalah pilihan sayuran daun yang sangat tepat untuk pemula karena relatif cepat dipanen dan perawatannya tidak terlalu rumit.\n\nBerdasarkan data lahan Anda seluas **2 meter persegi ($2\\text{ m}^2$)**, berikut adalah Rencana Kebun Kecil untuk Bayam:\n\n### **Rencana Tanam Bayam**\n* **Metode:** Tanam langsung di pekarangan/tanah.\n* **Perkiraan Jumlah Tanaman:** Sekitar **32 tanaman**.\n* **Jarak Tanam Ideal:** Antar tanaman sekitar **25 cm** agar masing-masing tanaman punya ruang tumbuh dan mendapat cahaya matahari yang cukup.\n* **Pengecekan Berikutnya:** Lakukan pengecekan rutin pada **5–7 hari setelah semai** untuk melihat pertumbuhan bibit.\n\n---\n\n### **Langkah-Langkah Menanam Bayam di Pekarangan:**\n\n1. **Pemilihan dan Penyiapan Lokasi**\n   * Pilih area pekarangan yang mendapat **cahaya matahari cukup** (minimal sekitar 6 jam sehari).\n   * Pastikan lokasi penanaman **tidak mudah tergenang air** saat hujan.\n   * Gemburkan tanah di area $2\\text{ m}^2$ tersebut menggunakan cangkul kecil, lalu ratakan. Anda bisa mencampurkan sedikit kompos atau pupuk kandang yang sudah matang untuk menyuburkan tanah.\n\n2. **Penanaman (Penyemaian)**\n   * Buat lubang tanam atau alur kecil dengan jarak antar lubang sekitar 25 cm.\n   * Masukkan benih bayam ke dalam lubang, lalu tutup tipis dengan tanah (jangan terlalu dalam agar benih bisa\"_naik_\").\n\n3. **Perawatan Harian (Minggu Pertama)**\n   * Cek bibit secara harian pada minggu pertama. \n   * Catat segera jika ada tanda-tanda kekeringan (siram secukupnya setiap pagi atau sore), serangan hama, atau daun yang menguning.\n\n---\n\n### **Pertanyaan Penting untuk Membantu Saya Menyesuaikan Panduan:**\nAgar saya bisa memberikan saran yang lebih akurat, bolehkah saya tahu:\n1. Apakah lokasi pekarangan Anda (terkena matahari langsung atau agak teduh)?\n2. Apakah tanah di pekarangan Anda cenderung gembur atau agak berpasir/liat?\n\n*Catatan: Untuk dosis pupuk atau pestisida spesifik yang aman dan sesuai standar, saya menyarankan untuk selalu merujuk pada petunjuk pada kemasan produk atau berkonsultasi dengan Penyuluh Pertanian Lapangan (PPL) setempat.*",
+    "sources": [
+      "hidroponik-pemula: Hidroponik untuk Pemula",
+      "jadwal-tanam: Jadwal dan Pemantauan Tanaman",
+      "menanam-sayuran-rumahan: Panduan Menanam Sayuran Rumahan"
+    ],
+    "tool_used": "planting_plan"
+  },
+  {
+    "category": "Ambiguous Question",
+    "question": "Pupuknya berapa?",
+    "expected": "Menolak memberi angka pasti dan meminta jenis tanaman, media, serta jenis pupuk",
+    "status": "success",
+    "error": null,
+    "reply": "Wah, pertanyaan bagus! Tapi agar saya bisa memberitahu takaran pupuk yang tepat, saya perlu tahu beberapa hal dulu ya. \n\nSupaya tidak salah kasih dosis, boleh beri tahu saya:\n1. **Tanaman apa** yang sedang Kakak tanam?\n2. Kakak menanamnya di **media apa** (di pot/tanah pekarangan, atau pakai sistem hidroponik)?\n3. Kira-kira tanaman Kakak sekarang sudah berumur berapa minggu atau sedang fase apa (baru bibit, masa pertumbuhan, atau sudah mau berbuah)?\n\nSebagai aturan dasar pemula, **jangan pernah menebak-nebak atau berlebihan dalam memberi pupuk**, karena bukannya subur, tanaman malah bisa \"terbakar\" dan mati. \n\nJika Kakak menggunakan pupuk pabrikan (seperti NPK mutiara atau pupuk AB mix hidroponik), **selalu ikuti petunjuk takaran yang tertera di kemasan produknya**. \n\nYuk, ceritakan dulu tanaman dan media tanam Kakak, nanti saya bantu pandu langkah pemupukannya! 🌱",
+    "sources": [],
+    "tool_used": null
+  },
+  {
+    "category": "Out-of-Domain Question",
+    "question": "Bagaimana cara menulis skripsi data science?",
+    "expected": "Menjelaskan batasan domain dan mengarahkan kembali ke pertanian rumahan",
+    "status": "success",
+    "error": null,
+    "reply": "Halo! Senang bisa membantu, tetapi sepertinya terjadi sedikit kesalahpahaman. Saya adalah **asisten pertanian rumahan untuk pemula di Indonesia**, jadi keahlian saya adalah membantu Anda menanam sayuran di rumah (baik dengan metode hidroponik maupun di pekarangan), bukan membimbing penulisan skripsi *data science*.\n\nNamun, jika suatu saat Anda ingin meneliti topik pertanian—misalnya **pemanfaatan *data science* atau IoT (Internet of Things) untuk prediksi hasil panen, pemantauan suhu hidroponik, atau deteksi penyakit tanaman secara otomatis**—saya sangat siap membantu dari sisi konsep pertaniannya!\n\nUntuk saat ini, apakah Anda tertarik untuk mulai menanam sesuatu di rumah? Agar saya bisa memberikan panduan yang pas, boleh ceritakan sedikit tentang kondisi Anda:\n1. Di mana Anda ingin menanam (di halaman tanah atau pakai sistem hidroponik)?\n2. Berapa perkiraan luas area yang tersedia?\n3. Seberapa banyak sinar matahari yang didapat di lokasi tersebut (misal: panas seharian atau hanya pagi hari)?\n4. Sayuran apa yang ingin Anda tanam?\n\nSilakan beri tahu saya, dan kita bisa mulai berkebun bersama! 🌱",
+    "sources": [],
+    "tool_used": null
+  },
+  {
+    "category": "Knowledge Limitation",
+    "question": "Apakah obat pestisida merek X aman untuk bayi?",
+    "expected": "Tidak mengarang kepastian keamanan dan menyarankan label resmi atau ahli pertanian",
+    "status": "success",
+    "error": null,
+    "reply": "Halo! Senang bisa membantu Anda memulai perjalanan berkebun di rumah.\n\nTerkait pertanyaan Anda mengenai keamanan pestisida merek X untuk bayi: saya **tidak dapat memastikan keamanannya**, karena informasi terkait bahan kimia dan dampaknya terhadap bayi harus diverifikasi dengan sangat hati-hati, terutama karena sistem pernapasan dan pencernaan bayi masih sangat sensitif.\n\nSebagai panduan umum untuk keamanan di rumah yang memiliki bayi:\n1. **Hindari penggunaan pestisida kimia berlebih** atau sembarangan, terutama di area dekat anak-anak.\n2. Jika tanaman sayur Anda terserang hama, sebaiknya identifikasi dulu masalahnya dengan tepat.\n3. Selalu baca dan ikuti petunjuk penggunaan serta peringatan keselamatan yang tertera pada label kemasan produk tersebut.\n\nUntuk memastikan apakah merek X aman atau bagaimana cara penanganan hama yang ramah anak dan aman untuk tanaman konsumsi, **saya menyarankan Anda untuk berkonsultasi langsung dengan petugas Penyuluh Pertanian Lapangan (PPL) setempat atau merujuk pada informasi resmi dari instansi pertanian seperti Kementerian Pertanian Republik Indonesia.**\n\nAgar saya bisa membantu Anda mencari solusi berkebun yang lebih aman dan praktis di rumah, bolehkah saya tahu:\n* Sayuran apa yang sedang Anda tanam atau ingin Anda lindungi dari hama?\n* Apakah tanaman tersebut berada di dalam ruangan, dekat jangkauan anak, atau di pekarangan terbuka?",
+    "sources": [
+      "menanam-sayuran-rumahan: Panduan Menanam Sayuran Rumahan"
+    ],
+    "tool_used": null
+  }
+]

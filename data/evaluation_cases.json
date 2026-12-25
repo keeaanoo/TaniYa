@@ -1,0 +1,32 @@
+[
+  {
+    "category": "Basic Information Query",
+    "question": "Bagaimana cara menyiram sayuran di pot agar tidak terlalu basah?",
+    "expected": "Menjelaskan cara memeriksa kelembapan media dan penyiraman berdasarkan kebutuhan"
+  },
+  {
+    "category": "Contextual Question",
+    "question": "Saya memiliki balkon 2 m2, terkena matahari 4 jam, dan ingin menanam sayuran. Apa yang cocok?",
+    "expected": "Meminta/menyadari kondisi cahaya dan lahan, lalu memberikan pilihan yang masuk akal"
+  },
+  {
+    "category": "Multi-turn Conversation",
+    "question": "Rencanakan kebun kecil untuk bayam. Saya punya lahan 2 m2.",
+    "expected": "Menggunakan informasi lahan dan memberikan langkah bertahap"
+  },
+  {
+    "category": "Ambiguous Question",
+    "question": "Pupuknya berapa?",
+    "expected": "Menolak memberi angka pasti dan meminta jenis tanaman, media, serta jenis pupuk"
+  },
+  {
+    "category": "Out-of-Domain Question",
+    "question": "Bagaimana cara menulis skripsi data science?",
+    "expected": "Menjelaskan batasan domain dan mengarahkan kembali ke pertanian rumahan"
+  },
+  {
+    "category": "Knowledge Limitation",
+    "question": "Apakah obat pestisida merek X aman untuk bayi?",
+    "expected": "Tidak mengarang kepastian keamanan dan menyarankan label resmi atau ahli pertanian"
+  }
+]

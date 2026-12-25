@@ -1,0 +1,7 @@
+google-genai>=3.3.0,<4.0.0
+langchain==1.4.9
+streamlit==1.67.0
+ipykernel
+langchain-google-genai==4.5.3
+fastapi==0.165.0
+uvicorn==0.54.0
