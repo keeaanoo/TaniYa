@@ -100,9 +100,11 @@ body {
   margin: 0;
 }
 
-button,
-textarea {
-  font: inherit;
+@layer base {
+  button,
+  textarea {
+    font: inherit;
+  }
 }
 
 button:focus-visible,
