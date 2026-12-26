@@ -109,6 +109,17 @@ Dengan backend aktif dan API key tersedia, jalankan dari root project:
 
 Script memerlukan akses jaringan untuk menghubungi model Gemini.
 
+## Deploy ke Vercel
+
+`vercel.json` mengonfigurasi Vercel Services (Beta) untuk membangun frontend Vite dari `frontend/` dan backend FastAPI dari root repository. Permintaan `/api/*` diteruskan ke backend; rute lainnya dilayani frontend pada domain yang sama.
+
+1. Push repository ke GitHub, lalu import repository tersebut sebagai project baru di Vercel.
+2. Pastikan **Root Directory** project adalah root repository dan Vercel Services tersedia/aktif untuk project.
+3. Tambahkan environment variable `GEMINI_API_KEY` di **Project Settings → Environment Variables** untuk environment yang akan digunakan. Jangan menambahkan awalan `VITE_` atau menyimpan key di repository.
+4. Deploy project. Uji `https://<domain>/api/health` dan buka `https://<domain>` untuk mencoba chatbot.
+
+Vercel Services saat ini berstatus Beta. Detail konfigurasi layanan dan routing berada di [`vercel.json`](vercel.json).
+
 ## Struktur project
 
 ```text
