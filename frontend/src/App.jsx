@@ -224,7 +224,7 @@ function App() {
         />
       )}
       <aside
-        className={`fixed inset-y-0 left-0 z-40 flex w-[280px] shrink-0 flex-col border-r border-dirt-light bg-dirt-card px-3 py-4 shadow-2xl transition-all duration-200 md:static md:translate-x-0 md:overflow-hidden md:shadow-none ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full'} ${isSidebarCollapsed ? 'md:w-0 md:border-r-0 md:px-0' : 'md:w-[280px]'}`}
+        className={`fixed inset-y-0 left-0 z-40 flex w-[280px] shrink-0 flex-col border-r border-dirt-light bg-dirt-card px-3 py-4 shadow-4xl transition-all duration-200 md:static md:translate-x-0 md:overflow-hidden md:shadow-none ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full'} ${isSidebarCollapsed ? 'md:w-0 md:border-r-0 md:px-0' : 'md:w-[280px]'}`}
       >
         <div className="mb-5 flex items-start justify-between px-2">
           <button
@@ -381,7 +381,7 @@ function App() {
             <h1 className="m-0 text-3xl font-bold leading-[1.15] tracking-tight text-white drop-shadow sm:text-4xl">
               Tanya TaniYa
             </h1>
-            <p className="mx-auto mb-8 mt-3 max-w-[470px] text-sm leading-relaxed text-sand-muted sm:mb-10 sm:text-base">
+            <p className="mx-auto mb-8 mt-3 max-w-full text-md leading-relaxed text-sand-muted sm:mb-10 sm:text-base">
               Tanyakan rencana berkebun praktis sesuai lahan, anggaran, dan pengalamanmu.
             </p>
             <div className="animate-fade-up grid w-full grid-cols-1 gap-3.5 text-left sm:grid-cols-3 sm:gap-4">

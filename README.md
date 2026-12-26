@@ -1,5 +1,7 @@
 # TaniYa
 
+![Poster ilmiah TaniYa](TaniYa%20Poster.png)
+
 TaniYa adalah chatbot berbahasa Indonesia yang membantu pemula memulai kebun sayur di rumah. Chatbot memberikan panduan praktis untuk menanam di pot, pekarangan, dan sistem hidroponik. Pengguna dapat bertanya tentang pemilihan tanaman, media tanam, penyiraman, pemantauan, serta langkah awal membuat rencana tanam.
 
 ## Tujuan dan pengguna
@@ -16,6 +18,27 @@ TaniYa dirancang untuk membantu orang yang ingin berkebun di rumah tetapi belum 
 
 API key Gemini dibaca oleh backend dari environment variable `GEMINI_API_KEY` atau file `.env` lokal. Kunci tersebut tidak dikirim ke browser.
 Sidebar menampilkan riwayat percakapan, dapat dilipat, dan menyediakan tombol untuk memulai chat baru atau menghapus obrolan. Riwayat disimpan secara lokal di browser yang digunakan dan tidak disinkronkan ke server.
+
+## Dependensi
+
+Dependensi backend Python tercantum di `requirements.txt`:
+
+- `fastapi` menyediakan API, validasi request, dan middleware CORS.
+- `uvicorn` menjalankan aplikasi FastAPI sebagai server ASGI.
+- `langchain` dan `langchain-google-genai` menghubungkan alur percakapan dengan model Gemini.
+- `google-genai` adalah SDK Google yang digunakan integrasi Gemini.
+- `pydantic` memvalidasi struktur pesan dan request API; paket ini dipasang sebagai dependensi FastAPI.
+
+Dependensi frontend dikelola terpisah melalui `frontend/package.json`:
+
+- `react` dan `react-dom` membangun antarmuka chatbot.
+- `react-markdown` dan `remark-gfm` menampilkan jawaban Markdown, termasuk format tabel dan daftar.
+- `vite` dan `@vitejs/plugin-react` menjalankan server pengembangan serta proses build React.
+- `tailwindcss` dan `@tailwindcss/vite` menyediakan styling antarmuka.
+- `oxlint` menjalankan pemeriksaan lint.
+- `@types/react` dan `@types/react-dom` menyediakan deklarasi tipe React untuk perkakas pengembangan.
+
+Instal dependensi backend dengan `pip install -r requirements.txt` dari root proyek. Untuk frontend, jalankan `npm install` dari folder `frontend`. Dependensi eksperimen yang dipasang langsung dari notebook mungkin tidak tercantum di kedua manifest tersebut.
 
 ## Cara kerja sistem
 

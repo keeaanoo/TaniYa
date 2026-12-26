@@ -1,4 +1,4 @@
-# Panduan Komprehensif Menanam Sayuran Rumahan di Pot dan Polybag
+# Panduan Menanam Sayuran Rumahan di Pot dan Polybag
 
 ## 1. Pendahuluan & Prinsip Urban Farming
 Menanam sayuran sendiri di pekarangan rumah (*home gardening* / *urban farming*) memberikan pasokan pangan sehat, segar, dan bebas dari sisa pestisida sintetis berbahaya. Metode budidaya dalam wadah seperti pot, polybag, atau kontainer bekas menjadi solusi ideal untuk keterbatasan lahan tanah terbuka di kawasan perkotaan.
